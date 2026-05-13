@@ -1,0 +1,30 @@
+name: ocr_card_passbook_scanner
+description: "Flutter OCR Card and Passbook Scanner assignment."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  google_mlkit_text_recognition: ^0.15.1
+  image_picker: ^1.2.1
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+dependency_overrides:
+  flutter_plugin_android_lifecycle: ^2.0.34
+
+flutter:
+  uses-material-design: true
