@@ -1,6 +1,10 @@
 # OCR Card & Passbook Scanner
 
-A Flutter technical assignment project that demonstrates OCR (Optical Character Recognition) and manual document parsing capabilities for banking and credit cards.
+A Flutter technical assignment project that demonstrates OCR (Optical Character Recognition
+
+https://github.com/user-attachments/assets/51a9e841-dda7-4a27-ad0e-90f224ad7bef
+
+) and manual document parsing capabilities for banking and credit cards.
 
 ## 🚀 Overview
 
